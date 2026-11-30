@@ -16,8 +16,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "NotiflyKMP",
-            url: "https://github.com/notifly-tech/notifly-kmp-sdk/releases/download/v0.1.2/NotiflyKMP.xcframework.zip",
-            checksum: "350282a21dc872ede1b4333a3048b1f914b5b2ab2c147ed03dc31ea3297d4c7a"
+            url: "https://github.com/notifly-tech/notifly-kmp-sdk/releases/download/v0.2.0/NotiflyKMP.xcframework.zip",
+            checksum: "352e24afdc6bb1f0a12b0f577503aa8fe29c33f3e0dcf6bc4e20a4f006186a58"
         ),
     ]
 )
